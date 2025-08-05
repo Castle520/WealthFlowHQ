@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WealthFlowHQ - Unlock Your Financial Freedom</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; background:#f5f7fa; color:#333; }
+  header { background:#004080; color:#fff; padding: 20px 10px; text-align:center; }
+  h1 { margin: 0; font-size:2.4rem; }
+  main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+  .lead-capture { background:#fff; padding: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-radius:6px; margin-bottom:40px; }
+  label { display:block; margin-bottom:8px; font-weight:bold; }
+  input[type="text"], input[type="email"] {
+    width: 100%; padding:10px; font-size:1rem; margin-bottom:15px; border:1px solid #ccc; border-radius:4px;
+  }
+  button {
+    background:#0073e6; color:#fff; border:none; padding:12px 20px; font-size:1rem; border-radius:4px; cursor:pointer;
+  }
+  button:hover { background:#005bb5; }
+  .blog-post { background:#fff; padding: 20px; border-radius:6px; box-shadow: 0 1px 6px rgba(0,0,0,0.1); margin-bottom:30px; }
+  .blog-post h2 { margin-top: 0; color:#004080; }
+  footer { text-align:center; padding: 20px; font-size:0.9rem; color:#666; margin-top: 50px; }
+  @media(max-width:600px) {
+    h1 { font-size:1.8rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Unlock Your Financial Freedom — Start Building Wealth Today</h1>
+</header>
+
+<main>
+  <section class="lead-capture">
+    <h2>Join 1,000+ readers getting weekly tips & exclusive tools</h2>
+    <p>Start with our FREE Personal Finance Starter Kit!</p>
+    <form id="subscribe-form" action="https://YOUR_MAILCHIMP_POST_URL" method="POST" target="_blank" novalidate>
+      <label for="fname">Your Name</label>
+      <input type="text" id="fname" name="FNAME" required placeholder="John Doe" />
+      
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="EMAIL" required placeholder="john@example.com" />
+      
+      <button type="submit">Get My Free Starter Kit</button>
+    </form>
+  </section>
+
+  <section class="blog-post">
+    <h2>Top 10 Credit Cards for Travel Rewards in 2025</h2>
+    <p><em>Published: August 2025</em></p>
+    <p>Travel rewards credit cards offer a powerful way to save money and unlock experiences. This guide covers what to look for in a card, the top picks for 2025, and tips to maximize your rewards without falling into debt.</p>
+    <h3>What to Look For</h3>
+    <ul>
+      <li>Sign-up bonuses</li>
+      <li>Points or miles value</li>
+      <li>Annual fees and perks</li>
+    </ul>
+    <h3>Top Cards of 2025</h3>
+    <ol>
+      <li><strong>Chase Sapphire Preferred:</strong> Great for beginners with strong bonuses.</li>
+      <li><strong>American Express Platinum:</strong> Premium perks, ideal for frequent travelers.</li>
+      <li><strong>Capital One Venture:</strong> Flat-rate miles on all purchases.</li>
+      <!-- Add more as needed -->
+    </ol>
+    <h3>Maximizing Rewards</h3>
+    <p>Use your card for everyday spending, time purchases around bonus categories, and pay off balances monthly to avoid interest.</p>
+    <h3>Tips to Avoid Fees & Debt</h3>
+    <ul>
+      <li>Set up automatic payments.</li>
+      <li>Avoid cash advances.</li>
+      <li>Watch out for annual fees vs. benefits.</li>
+    </ul>
+    <p>Ready to start? <a href="https://www.example-affiliate-link.com" target="_blank" rel="noopener">Apply for the Chase Sapphire Preferred here</a> and earn travel rewards today!</p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 WealthFlowHQ. All rights reserved.
+</footer>
+
+</body>
+</html>
